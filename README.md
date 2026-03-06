@@ -19,7 +19,7 @@ Raw Data → Bronze → Silver → Gold
 ## 🚀 Project Roadmap
 
 - [x] Project setup
-- [ ] Bronze ingestion
+- [x] Bronze ingestion
 - [ ] Silver transformation
 - [ ] Gold aggregation
 - [ ] Data Quality
